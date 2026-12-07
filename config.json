@@ -1,4 +1,4 @@
 {
-  "supabaseUrl": "https://lztqglkrwgjfurnnoxbf.supabase.co/rest/v1/",
-  "supabaseKey": "sb_publishable_0QAM29bVf9NdxHZMZlEKlA_CTHhMgg7"
+  "supabaseUrl": "https://lztqglkrwgjfurnnoxbf.supabase.co",
+  "supabaseKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx6dHFnbGtyd2dqZnVybm5veGJmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2NTgyNzQsImV4cCI6MjExMjIzNDI3NH0.NqxGlyIWTAuqf7sjWp1cMYEyKGsHV1F04mFfNlQ6SIo"
 }
