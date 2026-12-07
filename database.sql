@@ -34,3 +34,9 @@ INSERT INTO tasks (title, description, completed, category_id) VALUES
     ('Implement REST API filters', 'Filter tasks by category and completion status', false, 1),
     ('Review teammate Pull Request', 'Check statistics.html implementation', false, 2),
     ('Buy groceries', 'Milk, coffee, fruit', false, 3);
+
+-- Grant permissions to anon and authenticated roles
+GRANT USAGE ON SCHEMA public TO anon, authenticated;
+GRANT ALL ON TABLE public.categories TO anon, authenticated;
+GRANT ALL ON TABLE public.tasks TO anon, authenticated;
+GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA public TO anon, authenticated;
