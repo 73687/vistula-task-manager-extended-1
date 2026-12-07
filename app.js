@@ -5,7 +5,7 @@ let categoriesCache = [];
 function getHeaders() {
     return {
         "apikey": SUPABASE_KEY,
-        "Authorization": `Bearer ${SUPABASE_KEY}`,
+        // Authorization header omitted for publishable key
         "Content-Type": "application/json",
         "Prefer": "return=representation"
     };
